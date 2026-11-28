@@ -52,7 +52,7 @@ export const featured = [
       'Front sur Netlify, API et base de données sur Railway.',
     ],
     stack: ['Vue.js', 'Node.js', 'Express', 'MySQL', 'Netlify', 'Railway'],
-    links: [{ label: 'Voir le site', href: 'https://pauline-bourdarias.netlify.app/' }],
+    links: [{ label: 'Voir le site', href: 'https://pauline.navalnorth.com/' }],
     image: 'pauline',
   },
 ]
