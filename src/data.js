@@ -1,7 +1,7 @@
 // Contenu du portfolio : tout le texte modifiable est ici.
 
 export const contact = {
-  email: 'moha_naval@live.com',
+  email: 'navalnorthpro@gmail.com',
   phone: '+33 7 53 47 40 50',
   phoneHref: 'tel:+33753474050',
   linkedin: 'https://www.linkedin.com/in/mohamed-navalnorth-10061626b/',
